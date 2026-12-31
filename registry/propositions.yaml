@@ -1,0 +1,26 @@
+schema_version: "0.1"
+propositions:
+  - id: ORG-ONT-0001
+    statement: "Something exists."
+    classifications: [metaphysical_proposition, candidate_axiom]
+    acceptance_status: proposed
+    justification_status: open
+    dependencies: []
+    formalization: null
+    proof_status: not_formalized
+    caution: "Formal inhabitance of a type does not establish metaphysical existence."
+  - id: ORG-ONT-0002
+    statement: "Existence and actuality may be distinguishable."
+    classifications: [hypothesis]
+    acceptance_status: proposed
+    dependencies: [ORG-ONT-0001]
+    formalization: null
+    proof_status: not_formalized
+  - id: ORG-MOD-0001
+    statement: "Relative to a fixed state and reachability relation, restriction to fewer transitions yields a subset of potentially reachable states."
+    classifications: [definition, theorem]
+    acceptance_status: formal_candidate
+    dependencies: []
+    formalization: Organon/Foundation.lean
+    proof_status: proof_source_unchecked
+    caution: "This is a set-inclusion result, not a universal claim about natural constraints."
