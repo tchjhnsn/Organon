@@ -1,0 +1,6 @@
+name = "organon"
+version = "0.1.0"
+defaultTargets = ["Organon"]
+
+[[lean_lib]]
+name = "Organon"
