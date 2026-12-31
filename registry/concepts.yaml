@@ -1,0 +1,48 @@
+schema_version: "0.1"
+status: provisional
+concepts:
+  - id: ORG-ONT-001
+    name: Existence
+    domain: ontology
+    definition: "The condition of being; its varieties are unsettled."
+    open_question: "Can existence be defined non-circularly?"
+  - id: ORG-ONT-002
+    name: Entity
+    domain: ontology
+    definition: "Something distinguishable within a specified domain of inquiry."
+    open_question: "Does distinguishability require independent existence?"
+  - id: ORG-ONT-003
+    name: Relation
+    domain: ontology
+    definition: "An association between specified relata."
+    open_question: "Are relations as fundamental as entities?"
+  - id: ORG-MOD-001
+    name: Potential
+    domain: modality
+    definition: "A possibility of a state or transformation under specified conditions."
+    open_question: "Is potential intrinsic, relational, or both?"
+  - id: ORG-MOD-002
+    name: Necessity
+    domain: modality
+    definition: "What must obtain relative to stated conditions or a modal system."
+    open_question: "How do physical, logical and normative necessity differ?"
+  - id: ORG-TRN-001
+    name: Constraint
+    domain: transformation
+    definition: "A condition delimiting accessible possibilities."
+    open_question: "Can constraints generate potential when systems are changed?"
+  - id: ORG-AXI-001
+    name: Value
+    domain: axiology
+    definition: "Provisional: contribution to realization of specified potential."
+    open_question: "Can value exist without a reference subject or end?"
+  - id: ORG-ECO-001
+    name: Agency
+    domain: ecology
+    definition: "Provisional: capacity to direct or regulate activity."
+    open_question: "How does agency differ from physical responsiveness?"
+  - id: ORG-ETH-001
+    name: Liberty
+    domain: normative_inquiry
+    definition: "Provisional: perceptual or normative interpretation of agentive potential."
+    open_question: "What grounds the normative significance of liberty?"
