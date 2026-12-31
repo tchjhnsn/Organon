@@ -1,4 +1,4 @@
-schema_version: "0.1"
+schema_version: "0.2"
 propositions:
   - id: ORG-ONT-0001
     statement: "Something exists."
@@ -17,10 +17,26 @@ propositions:
     formalization: null
     proof_status: not_formalized
   - id: ORG-MOD-0001
-    statement: "Relative to a fixed state and reachability relation, restriction to fewer transitions yields a subset of potentially reachable states."
+    statement: "Under a fixed domain and supplied reachability relation, restricting allowed transitions yields a subset of immediate potential states."
     classifications: [definition, theorem]
     acceptance_status: formal_candidate
     dependencies: []
     formalization: Organon/Foundation.lean
-    proof_status: proof_source_unchecked
-    caution: "This is a set-inclusion result, not a universal claim about natural constraints."
+    proof_status: awaiting_ci
+    caution: "Subset reasoning is not a general causal thesis about constraints."
+  - id: ORG-ONT-0003
+    statement: "Equality induces a reflexive binary relation on any specified entity carrier."
+    classifications: [theorem]
+    acceptance_status: formal_candidate
+    dependencies: []
+    formalization: Organon/Ontology.lean
+    proof_status: awaiting_ci
+    caution: "Does not establish that substance ontology is prior to relational ontology."
+  - id: ORG-ONT-0004
+    statement: "A modeled process transition is a member of the immediate potential relation induced by that process model."
+    classifications: [theorem]
+    acceptance_status: formal_candidate
+    dependencies: []
+    formalization: Organon/Ontology.lean
+    proof_status: awaiting_ci
+    caution: "Immediate potential is a defined one-step relation, not metaphysical potentiality."
