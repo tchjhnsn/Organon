@@ -8,3 +8,4 @@ import Organon.Mechanisms
 import Organon.Governance
 import Organon.GroupDecision
 import Organon.FiniteBallot
+import Organon.ValidatedBallot
