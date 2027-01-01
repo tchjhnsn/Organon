@@ -7,3 +7,4 @@ import Organon.Activity
 import Organon.Mechanisms
 import Organon.Governance
 import Organon.GroupDecision
+import Organon.FiniteBallot
