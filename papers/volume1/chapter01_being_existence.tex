@@ -1,0 +1,50 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{countermodel}{Countermodel}
+\title{Organon: Volume I, Chapter 1 --- Being and Existence}
+\author{Organon Research Project}
+\date{Working manuscript v0.1}
+\begin{document}
+\maketitle
+\section{Method}
+Formal domains, assertions, and metaphysical interpretations must be distinguished. A model-theoretic theorem is not evidence that a metaphysical theory is true.
+\section{Existence and identity}
+\begin{definition}
+A signature specifies sorts and symbols. A structure interprets each sort as a domain and each symbol as a relation or function. An existence predicate $E$ is interpreted as a subset of its domain.
+\end{definition}
+\begin{proposition}[ORG-V1-001]
+Under standard first-order equality semantics, $\models\forall x\,(x=x)$.
+\end{proposition}
+\begin{proof}
+Equality is interpreted as identity; every element is identical to itself.
+\end{proof}
+\section{Existence and actuality}
+\begin{definition}
+Let $D$ be a domain, $S$ a set of states, and $A\subseteq D\times S$. Define $\operatorname{Actual}(x,s)$ iff $(x,s)\in A$.
+\end{definition}
+\begin{countermodel}[ORG-V1-002]
+Let $D=\{a\}$, $S=\{s_0,s_1\}$, $E=\{a\}$, and $A=\{(a,s_1)\}$. Then $E(a)$ holds but $\operatorname{Actual}(a,s_0)$ does not.
+\end{countermodel}
+This establishes non-entailment in an unconstrained signature, not the metaphysical reality of merely possible objects.
+\section{Rival starting points}
+Substance ontology privileges bearers of properties; relational ontology privileges structural positions; process ontology privileges events and transformations. Their metaphysical priority is unsettled by these formal representations.
+\section{Individuation}
+\begin{definition}
+For a specified predicate vocabulary $\mathcal P$, let $x\equiv_{\mathcal P}y$ mean that all predicates in $\mathcal P$ agree on $x$ and $y$.
+\end{definition}
+\begin{proposition}[ORG-V1-003]
+$x=y$ implies $x\equiv_{\mathcal P}y$.
+\end{proposition}
+\begin{proof}
+Substitution of identicals preserves predicate truth.
+\end{proof}
+\begin{countermodel}[ORG-V1-004]
+Take distinct $a,b$ and a vocabulary containing only $P$, with both $P(a)$ and $P(b)$ true. Then $a\equiv_{\mathcal P}b$ but $a\neq b$.
+\end{countermodel}
+\section{Research obligations}
+Each claim needs a stable identifier, semantic context, explicit premises, countermodels, and proof or evidence status. Printed proofs are not Lean certificates. Historical interpretations require checked sources before publication.
+\section{Next}
+Identity across change, relations, process, potentiality, actuality and necessity require further chapters and competing models.
+\end{document}
