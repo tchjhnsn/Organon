@@ -9,3 +9,4 @@ import Organon.Governance
 import Organon.GroupDecision
 import Organon.FiniteBallot
 import Organon.ValidatedBallot
+import Organon.BallotInvariants
