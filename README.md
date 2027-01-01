@@ -2,7 +2,7 @@
 
 A model-driven, formally verifiable architecture for investigating first principles and their applications in natural philosophy, axiology, ethics, ecology, and economics.
 
-**Status:** Research prototype v0.1. All substantive ontological and normative claims remain provisional.
+**Status:** Active research prototype; milestones M00–M12 remain subject to evidence-based acceptance. All substantive ontological and normative claims remain provisional.
 
 ## Principles
 
@@ -19,7 +19,12 @@ A model-driven, formally verifiable architecture for investigating first princip
 - `docs/OPEN_QUESTIONS.md`: foundational unsettled questions.
 - `registry/concepts.yaml`: provisional concept registry.
 - `registry/propositions.yaml`: candidate propositions with evidence and proof status.
-- `Organon/Foundation.lean`: a minimal Lean 4 formalization of domain-relative existence and potential.
+- `Organon/Foundation.lean`, `Organon/Ontology.lean`, `Organon/Identity.lean`: foundational candidate models.
+- `Organon/Coordination.lean`, `Organon/Mechanisms.lean`, `Organon/Governance.lean`: natural and collective organization models.
+- `Organon/GroupDecision.lean`, `Organon/FiniteBallot.lean`, `Organon/ValidatedBallot.lean`, `Organon/BallotInvariants.lean`: decision procedures and structural proof obligations.
+- `Organon/Modality.lean`: state-relative reachability and possibility (proposed in PR #15).
+- `docs/ROADMAP.md`: complete milestone roadmap and evidence gates.
+- `docs/LATEX_WORKFLOW.md` and `papers/`: publication-oriented mathematical exposition.
 - `.github/workflows/lean.yml`: checks that the Lean source compiles.
 
 ## Getting started
