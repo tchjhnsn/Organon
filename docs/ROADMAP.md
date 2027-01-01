@@ -198,6 +198,10 @@ A single phenomenon may simultaneously exhibit several types of relation:
 | Normative | Ought, justice, duties, legitimate ends | Does not follow merely from natural occurrence |
 | Institutional | Offices, contracts, employment, property | Constructed does not mean unnatural |
 
+## Mathematical publication track (LaTeX)
+
+Lean 4 remains the proof checker; LaTeX provides mathematical exposition and publication-ready manuscripts. See `docs/LATEX_WORKFLOW.md` and `papers/collective_agency.tex`. Initial manuscript sources are optional and not yet compiled in CI. A later milestone adds stable proposition-to-Lean cross-references and optional pinned PDF builds, without conflating TeX typesetting with verification.
+
 ## Proposed model and documentation layout
 
 - `Organon/Foundation.lean`, `Organon/Ontology.lean`, `Organon/Identity.lean`: existing foundational work on development branches.

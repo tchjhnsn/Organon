@@ -1,0 +1,47 @@
+% Organon research note: illustrative notation only, not a Lean proof.
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb}
+\title{Organon: Collective Agency and Governance}
+\author{Organon Research}
+\date{}
+\begin{document}
+\maketitle
+\section{Theory-relative predicates}
+Let $G$ be groups and $D$ be decisions. For a theory $T$,
+\[
+\operatorname{Organized}_T(g),\quad
+\operatorname{Agent}_T(g),\quad
+\operatorname{Decides}_T(g,d),\quad
+\operatorname{Governed}_T(g).
+\]
+Define $\operatorname{Authority}_T(g,d)$ as a separate descriptive
+or institution-relative claim and $\operatorname{Legitimate}_T(g,d)$
+as a normative claim, subject to an explicit ethical interpretation.
+\section{Non-entailments in the minimal signature}
+Because the predicates are independent, the minimal signature admits
+countermodels to each universal entailment:
+\[
+\not\models \forall g\,
+(\operatorname{Organized}(g)\to\operatorname{Agent}(g)),
+\]
+\[
+\not\models \forall g\,\forall d\,
+(\operatorname{Governed}(g)\to\operatorname{Authority}(g,d)),
+\]
+\[
+\not\models \forall g\,\forall d\,
+(\operatorname{Authority}(g,d)\to\operatorname{Legitimate}(g,d)).
+\]
+\section{Conditional bridges}
+A substantive theory may postulate
+\[
+\forall g\,\forall d\,
+(\operatorname{Decides}(g,d)\to\operatorname{Agent}(g)),
+\]
+but a moral bridge from authority to legitimacy is not an empirical
+consequence of organized behavior.
+\section{Verification boundary}
+The Lean declarations in \texttt{Organon/Governance.lean} are the
+machine-checked source of these model-relative claims. This document
+is mathematical exposition, not an independent proof certificate.
+\end{document}
