@@ -28,8 +28,8 @@ structure Election (Voter Time : Type) where
 
 def valid {Voter Time : Type} [DecidableEq Voter] [DecidableEq Time]
     (e : Election Voter Time) : Bool :=
-  e.ballots.all (fun b => b.voter ∈ e.eligible && b.time == e.time) &&
-    (e.ballots.map Ballot.voter).Nodup
+  e.ballots.all (fun b => decide (b.voter ∈ e.eligible) && decide (b.time = e.time)) &&
+    decide ((e.ballots.map Ballot.voter).Nodup)
 
 def participating {Voter Time : Type} (e : Election Voter Time) : Nat :=
   (e.ballots.filter (fun b => b.choice != .abstain)).length
