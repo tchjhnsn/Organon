@@ -1,0 +1,66 @@
+\documentclass[11pt]{book}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\title{Organon: Volume 0\\Prolegomena to a Systematic Philosophy}
+\author{Organon Research Project}
+\date{Working draft 0.1}
+\begin{document}
+\frontmatter\maketitle
+\chapter*{Abstract}
+Organon is a programme for systematic philosophy integrating conceptual analysis, mathematical modeling, functional programming, proof assistants, empirical research, and scholarly criticism. This prolegomena defends the architecture, distinguishes its methods, and introduces a provisional taxonomy of knowledge claims.
+\tableofcontents\mainmatter
+\part{The Necessity of a System}
+\chapter{The Fragmentation of Knowledge}
+Specialized disciplines use shared words such as cause, nature, function, agency, and value with different meanings. Organon seeks explicit translation and traceable argument, not forced agreement. Systematic philosophy is a framework for comparing theories rather than a closed doctrine.
+\chapter{First Principles and the Possibility of Unity}
+Primitive symbols, methodological assumptions, formal axioms, purported self-evident propositions, and metaphysical claims are different things. Logical dependence is not the same as causal, explanatory, semantic, or normative dependence. Unity of inquiry does not entail reduction to a single discipline.
+\part{The Architecture of Knowledge}
+\chapter{The Orders of Inquiry}
+Organon investigates logic and epistemology; ontology and identity; modality and transformation; natural organization; agency and welfare; ecological economy; ethics; and governance and institutions. These are connected research programmes, not a chain of automatic deductions.
+\chapter{Metamodels and the Model-Driven Method}
+M3 governs the construction of modeling languages. M2 defines metaconcepts such as entity, relation, state, process, and proposition. M1 contains particular theories. M0 contains represented cases, observations, and simulations. This is a methodological adaptation of metamodeling, not a proof that modeled objects exist independently.
+Conceptual models (CIM) are philosophical arguments and manuscripts; platform-independent models (PIM) are typed concepts and formal propositions; platform-specific models (PSM) include Lean 4 implementations and executable simulations. Mappings must record their assumptions and semantic losses.
+\chapter{A Classification of Knowledge}
+The Prolegomena should introduce the taxonomy required by the entire research system. Volume I should defend and deepen the epistemology underlying it. We distinguish five independent axes:
+\begin{enumerate}
+\item Domain: logic, mathematics, metaphysics, physics, biology, history, social science, ethics, aesthetics, and practical knowledge.
+\item Method: deduction, conceptual analysis, observation, experiment, testimony, interpretation, phenomenological report, and practical deliberation.
+\item Logical role: primitive, definition, axiom, hypothesis, lemma, theorem, corollary, and observation.
+\item Claim type: descriptive, explanatory, predictive, modal, interpretive, or normative.
+\item Status: proposed, formally verified, empirically supported, contested, underdetermined, superseded, or rejected.
+\end{enumerate}
+These axes are not a hierarchy. A mathematical theorem is a domain-specific claim with a logical role and deductive justification; a verified proof is not automatically an empirically true or morally justified proposition. Volume I should examine knowledge, truth, belief, justification, skepticism, self-evidence, induction, testimony, and rival epistemologies.
+\chapter{The Proposition Registry}
+Each claim has a stable identifier, natural-language statement, formal interpretation when appropriate, premises, dependencies, status, evidence, objections, and countermodels. Changes to definitions trigger review of dependent claims. This permits theory comparison without pretending all disputes can be settled by computation.
+\part{The Method of Inquiry}
+\chapter{From Philosophical Language to Formal Models}
+Natural language enables nuance but may conceal equivocation. Formalization makes assumptions and inference rules explicit but can lose meaning. Every translation should preserve its original interpretation, limitations, and excluded alternatives.
+\chapter{From Philosophical Argument to Executable Knowledge}
+\section{Why informal inspection is insufficient}
+Large philosophical systems contain interdependent propositions distributed across many works. Scholarly readers can challenge interpretations and premises, but cannot reliably exhaust every formal dependency. A revised definition may undermine distant arguments without being noticed.
+\section{Why functional programming?}
+Explicit inputs and outputs, composition, referential transparency where applicable, and controlled effects support reproducible transformations and testable finite models. Functional programming is a modeling discipline, not a metaphysical ontology or a guarantee of correctness.
+\section{Why formal verification?}
+Under propositions-as-types interpretations, proofs are terms of proposition-types. Lean 4 checks whether a formal derivation is valid under its assumptions. It can detect invalid inferences and broken proof dependencies. It cannot establish that a premise describes reality or that a normative conclusion is justified.
+\section{Why not replace peer review?}
+Peer review assesses importance, historical interpretation, premise plausibility, empirical methods, and ethical reasoning. Formal verification checks encoded derivations. Empirical investigation tests correspondence to the observable world. These are complementary standards, not substitutes.
+\section{Cumulative philosophy}
+By recording dependencies, countermodels, proof certificates, and revisions, Organon can make disputes inspectable and formal consequences reproducible. The goal is not automated truth but a durable, criticizable research record.
+\chapter{Demonstration, Evidence, and Revision}
+Formal entailment, empirical adequacy, metaphysical truth, and normative justification are independent tests. Observations require operational definitions, provenance, uncertainty, and rival explanations. Competing theories and failed conjectures should remain published alongside surviving results.
+\part{Unity and Application}
+\chapter{From Being to Organization}
+Ontology, identity, possibility, and change inform studies of ecological and collective systems. Cooperation, coordination, and communication are separate phenomena unless a theory explicitly connects them.
+\chapter{From Organization to Value and Ethics}
+Biological function does not automatically imply consciousness or moral obligation. A transition from what is natural to what ought to be requires a defensible normative bridge. Rival accounts of welfare and flourishing should be compared.
+\chapter{From Natural Economy to Political Economy}
+Acquisition, maintenance, transformation, and scarcity can be studied without beginning with money or employment. Physical energy is not identical to value. Property, markets, governance, authority, and legitimacy require additional institutional and normative theories.
+\chapter{The Publication Programme}
+Volume 0 establishes the architecture and method. Volume I develops first principles, logic, and epistemology. Volume II studies natural organization. Volume III examines experience and value. Volume IV studies ethics and teleology. Volume V investigates society and political economy. Volume VI develops formal models and applications.
+\appendix\chapter{Verification Contract}
+Every theorem must identify its assumptions and formal environment. Every empirical claim must identify evidence. Every normative argument must expose its evaluative premises. A successful Lean build establishes neither metaphysical truth nor ethical authority. Scholarly criticism remains essential.
+\chapter{Scholarship Still Required}
+A publication-ready edition requires checked primary and secondary sources in philosophy, epistemology, formal methods, scientific modeling, functional programming, and metamodeling. This working draft does not fabricate citations.
+\end{document}
