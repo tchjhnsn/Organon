@@ -40,3 +40,30 @@ propositions:
     formalization: Organon/Ontology.lean
     proof_status: awaiting_ci
     caution: "Immediate potential is a defined one-step relation, not metaphysical potentiality."
+  - id: ORG-MOD-0002
+    statement: "Under reflexive-transitive reachability, an actual goal is possible."
+    classifications: [theorem]
+    acceptance_status: formal_candidate
+    dependencies: []
+    formalization: Organon/Modality.lean
+    lean_declaration: Organon.Modality.actual_implies_possible
+    proof_status: awaiting_ci
+    caution: "Depends on reflexive accessibility and a supplied transition relation."
+  - id: ORG-MOD-0003
+    statement: "Under reflexive-transitive reachability, a necessary goal holds at the initial state."
+    classifications: [theorem]
+    acceptance_status: formal_candidate
+    dependencies: []
+    formalization: Organon/Modality.lean
+    lean_declaration: Organon.Modality.necessary_implies_actual
+    proof_status: awaiting_ci
+    caution: "Necessity is relative to a selected accessibility relation."
+  - id: ORG-MOD-0004
+    statement: "Restricting a transition relation preserves inclusion of reachable states."
+    classifications: [theorem]
+    acceptance_status: formal_candidate
+    dependencies: []
+    formalization: Organon/Modality.lean
+    lean_declaration: Organon.Modality.reachable_mono
+    proof_status: awaiting_ci
+    caution: "Fixed state domain and relation inclusion; not a universal empirical claim about constraints."
