@@ -1,50 +1,171 @@
-\documentclass{article}
-\usepackage{amsmath,amssymb,amsthm}
-\newtheorem{definition}{Definition}
-\newtheorem{proposition}{Proposition}
-\newtheorem{countermodel}{Countermodel}
-\title{Organon: Volume I, Chapter 1 --- Being and Existence}
+\documentclass[11pt]{book}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,longtable}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+\newtheorem{countermodel}[definition]{Countermodel}
+\theoremstyle{remark}\newtheorem{remark}[definition]{Remark}
+\title{ORGANON\\First Principles and Their Applications\\A Mathematical--Philosophical Research Manuscript}
 \author{Organon Research Project}
-\date{Working manuscript v0.1}
+\date{Working draft v0.2}
 \begin{document}
-\maketitle
-\section{Method}
-Formal domains, assertions, and metaphysical interpretations must be distinguished. A model-theoretic theorem is not evidence that a metaphysical theory is true.
-\section{Existence and identity}
-\begin{definition}
-A signature specifies sorts and symbols. A structure interprets each sort as a domain and each symbol as a relation or function. An existence predicate $E$ is interpreted as a subset of its domain.
+\frontmatter\maketitle
+\chapter*{Abstract}
+Organon is a research programme for articulating, comparing, testing, and conditionally proving theories of existence, identity, potential, change, natural organization, agency, value, governance, ethics, and economy. It separates formal entailment from empirical adequacy, metaphysical interpretation, and normative justification. This manuscript consolidates the current programme, including its formal propositions, countermodels, competing interpretations, and future proof obligations. It is a research draft, not a peer-reviewed or entirely machine-verified treatise.
+\tableofcontents\mainmatter
+\chapter{First Philosophy and Method}
+The inquiry begins without assuming that reality must be understood primarily through substances, relations, or processes. The formal carrier of a theory is not necessarily a metaphysical inventory. We distinguish the question of what is, what is possible, what is known, and what ought to be.
+\begin{definition}[Theory and entailment]
+A many-sorted signature specifies carriers and symbols. A model interprets them. For a theory $T$, $T\models\varphi$ means every model of $T$ satisfies $\varphi$. This relation does not establish that $T$ describes the world.
 \end{definition}
-\begin{proposition}[ORG-V1-001]
-Under standard first-order equality semantics, $\models\forall x\,(x=x)$.
+\begin{proposition}[Reflexivity of identity]
+Under standard first-order equality semantics, $\models\forall x(x=x)$.
 \end{proposition}
 \begin{proof}
-Equality is interpreted as identity; every element is identical to itself.
+Equality denotes identity on the relevant carrier; each member is identical to itself.
 \end{proof}
-\section{Existence and actuality}
-\begin{definition}
-Let $D$ be a domain, $S$ a set of states, and $A\subseteq D\times S$. Define $\operatorname{Actual}(x,s)$ iff $(x,s)\in A$.
+\begin{remark}
+Nonempty-domain semantics validates $\exists x(x=x)$, but this convention is not an independent demonstration of metaphysical or physical existence. Free and empty-domain logics require distinct treatments.
+\end{remark}
+Every proposition should record a stable ID, logical context, assumptions, dependencies, status, objections, countermodels, and evidence. A mathematical proof, Lean verification, empirical confirmation, and ethical justification are four distinct assessments.
+\chapter{Being, Relation, and Identity}
+A substance ontology privileges property-bearing entities; a relational ontology privileges relational structure; a process ontology privileges events and transformations. A pluralist interpretation may admit all three. Representing one theory with sets or graphs does not establish its metaphysical priority.
+\begin{definition}[Vocabulary-relative indiscernibility]
+For a fixed family of predicates $\mathcal P$, write $x\equiv_{\mathcal P}y$ if every predicate in $\mathcal P$ has the same truth value for $x$ and $y$.
 \end{definition}
-\begin{countermodel}[ORG-V1-002]
-Let $D=\{a\}$, $S=\{s_0,s_1\}$, $E=\{a\}$, and $A=\{(a,s_1)\}$. Then $E(a)$ holds but $\operatorname{Actual}(a,s_0)$ does not.
-\end{countermodel}
-This establishes non-entailment in an unconstrained signature, not the metaphysical reality of merely possible objects.
-\section{Rival starting points}
-Substance ontology privileges bearers of properties; relational ontology privileges structural positions; process ontology privileges events and transformations. Their metaphysical priority is unsettled by these formal representations.
-\section{Individuation}
-\begin{definition}
-For a specified predicate vocabulary $\mathcal P$, let $x\equiv_{\mathcal P}y$ mean that all predicates in $\mathcal P$ agree on $x$ and $y$.
-\end{definition}
-\begin{proposition}[ORG-V1-003]
+\begin{proposition}[Identity preserves predicates]
 $x=y$ implies $x\equiv_{\mathcal P}y$.
 \end{proposition}
 \begin{proof}
-Substitution of identicals preserves predicate truth.
+Substitution of identicals preserves each predicate's truth value.
 \end{proof}
-\begin{countermodel}[ORG-V1-004]
-Take distinct $a,b$ and a vocabulary containing only $P$, with both $P(a)$ and $P(b)$ true. Then $a\equiv_{\mathcal P}b$ but $a\neq b$.
+\begin{countermodel}[Restricted indiscernibility]
+Take distinct $a,b$ and a vocabulary with one predicate $P$ true of both. Then $a\equiv_{\mathcal P}b$ without $a=b$.
 \end{countermodel}
-\section{Research obligations}
-Each claim needs a stable identifier, semantic context, explicit premises, countermodels, and proof or evidence status. Printed proofs are not Lean certificates. Historical interpretations require checked sources before publication.
-\section{Next}
-Identity across change, relations, process, potentiality, actuality and necessity require further chapters and competing models.
+Let $\tau$ relate states and $I_{s,t}$ identify persistent entities across states. A transition $s\tau t$ does not entail that $I_{s,t}$ is nonempty. Organisms, rivers, flames, fission, and replacement-parts machines test rival persistence criteria. Parthood, organization, and numerical identity are not equivalent.
+\chapter{Potential, Actuality, and Necessity}
+\begin{definition}[Reachability and modality]
+Let $S$ be a state space, $\tau$ a one-step transition relation, and $\tau^*$ its reflexive-transitive closure. For $P\subseteq S$, define
+\[
+\operatorname{Possible}_{\tau}(P,s)\iff
+\exists t\;(s\tau^*t\land P(t)),
+\quad
+\operatorname{Necessary}_{\tau}(P,s)\iff
+\forall t\;(s\tau^*t\Rightarrow P(t)).
+\]
+Actuality of $P$ at $s$ is $P(s)$.
+\end{definition}
+\begin{proposition}[Actuality implies possibility]
+$P(s)$ implies $\operatorname{Possible}_{\tau}(P,s)$.
+\end{proposition}
+\begin{proof}
+Choose $t=s$, using reflexivity of reachability.
+\end{proof}
+\begin{proposition}[Necessity implies actuality]
+$\operatorname{Necessary}_{\tau}(P,s)$ implies $P(s)$.
+\end{proposition}
+\begin{proof}
+Instantiate the universal claim at $s$.
+\end{proof}
+\begin{countermodel}[Possibility without actuality]
+Let $S=\{0,1\}$, $\tau=\{(0,1)\}$, and $P=\{1\}$. Then $P$ is possible at $0$ but not actual there.
+\end{countermodel}
+\begin{proposition}[Restricting transitions]
+If $\tau_r\subseteq\tau_g$ on the same state space, every $\tau_r$-reachable state is $\tau_g$-reachable.
+\end{proposition}
+\begin{proof}
+Induct on the length of a finite $\tau_r$ path. Each edge is also a $\tau_g$ edge.
+\end{proof}
+This does not imply every real constraint reduces practical potential. Enabling structures can change mechanisms, resources, and the state space. Physical possibility, agent capacity, opportunity, and normative liberty must be modeled separately.
+\chapter{Change, Causation, and Function}
+A state transition describes change but does not identify its cause. Causal explanation requires further assumptions about mechanisms, interventions, counterfactuals, or structural dependence. A biological function, an agent's purpose, and a metaphysical final cause are not synonymous. An observed tendency toward an end does not itself establish a moral duty to promote it.
+\chapter{Natural Relationships and Organization}
+Natural relations include physical interaction, reproduction, kinship, mutualism, competition, parental care, association, signaling, coordination, cooperation, and division of activity. These are orthogonal classifications rather than a single hierarchy.
+\begin{definition}[Independent predicates]
+Let $C(g)$ mean a group coordinates, $K(g)$ mean it cooperates, and $M(g)$ mean it communicates. The minimal signature imposes no implications between them.
+\end{definition}
+\begin{proposition}[No automatic implication]
+None of $C\Rightarrow K$, $K\Rightarrow M$, or $M\Rightarrow C$ is logically valid in the minimal signature.
+\end{proposition}
+\begin{proof}
+For each implication, take a one-element model with the antecedent true and consequent false.
+\end{proof}
+The formal result concerns definitions and possible interpretations, not an empirical claim that a particular animal or machine exhibits one activity without another. Mechanisms, interdependence, and time must be considered. Bees, wolves, elephants, ecosystems, households, and mechanical assemblies are candidate case studies, not interchangeable examples.
+\chapter{Collective Agency, Governance, and Politics}
+Association, organization, governance, collective decision, politics, power, authority, and legitimacy must be distinguished. Narrow definitions of politics emphasize public institutions and binding decisions; broader definitions emphasize power and conflict in collective ordering. The framework should compare both.
+\begin{definition}[Governance vocabulary]
+Let $O(g)$ mean organized, $A(g)$ mean a collective agent, $G(g)$ mean governed, $H(g,d)$ mean possessing authority over a decision, and $L(g,d)$ mean legitimate under a specified normative theory.
+\end{definition}
+\begin{proposition}[Descriptive independence]
+Neither $O(g)\Rightarrow A(g)$ nor $H(g,d)\Rightarrow L(g,d)$ is valid in the unconstrained signature.
+\end{proposition}
+\begin{proof}
+A one-element model with a true antecedent and false consequent is a countermodel.
+\end{proof}
+A finite ballot model can require eligible voters, matching timestamps, and unique voter IDs. With support $n_+$, opposition $n_-$, and abstention $n_0$, strict majority may mean $n_+>n_-$ after validity and quorum checks. Whether abstentions count toward quorum is a design choice.
+\begin{proposition}[No opposing strict majorities]
+It is impossible that $n_+>n_-$ and $n_->n_+$ simultaneously.
+\end{proposition}
+\begin{proof}
+Strict order on natural numbers is asymmetric.
+\end{proof}
+\begin{proposition}[Ballot conservation: paper proof obligation]
+If every ballot has exactly one of three choices, then $n_++n_-+n_0=|B|$.
+\end{proposition}
+\begin{proof}
+Induct on the ballot list. Each ballot contributes one to exactly one count.
+\end{proof}
+The conservation statement is not claimed to be Lean-verified in this manuscript. Delegation, revocation, time-bounded mandates, and voter eligibility remain future models. Procedural validity is not moral legitimacy.
+\chapter{Experience, Agency, Welfare, and Value}
+Physical condition, biological viability, sentience, subjective experience, desire, agency, and moral standing are different concepts. Function does not establish consciousness. A valuation must specify its beneficiary, reference outcome, context, measurement units, and evaluative assumptions.
+\begin{definition}[Relative value]
+A candidate valuation is $v_{\theta}:X\times C\to Y$, where $\theta$ specifies the evaluator, ends, and measurement conventions.
+\end{definition}
+The hypothesis that value involves realizing or maintaining specified potentials requires a theory of which potentials are good. A larger reachable state space may include harmful states. A universal scalar value measure has not been established.
+\chapter{Physical and Ecological Economy}
+Acquisition, maintenance, transformation, storage, access, scarcity, and exchange can be studied before assuming markets, wages, or money. Mass, energy, exergy, time, and information are distinct measurements with dimensions and reference conditions. Energy expenditure does not entail value.
+A candidate ecological-labor concept concerns organized expenditure of capacity toward specified maintenance or transformation. It must be tested against passive processes, waste, animal activity, unpaid care, and machines. Employment is an institutional relationship, not a necessary condition of work or productive activity. Property, firms, money, markets, and public policy require additional institutional models.
+\chapter{Ethics, Teleology, and Political Economy}
+\begin{proposition}[The descriptive-normative gap]
+For independent predicates $F$ and $O$, $F(a)$ does not logically entail $O(a)$.
+\end{proposition}
+\begin{proof}
+Choose a model where $F(a)$ is true and $O(a)$ is false.
+\end{proof}
+A bridge axiom can be proposed, but it then requires normative defense. Natural occurrence, reproductive function, or persistent social practice does not automatically impose universal duty. Virtue ethics, natural law, consequentialism, and other ethical approaches should be compared on their actual premises. A common-good political theory must specify the good and justify its proposed authority.
+\chapter{Verification, Research, and Publication}
+The research pipeline is conceptual analysis, mathematical manuscript, proposition registry, Lean formalization, empirical protocol where applicable, and scholarly review. Lean checks derivations in its formal environment, not the empirical truth or moral authority of the interpretations. LaTeX provides readable exposition, not proof checking.
+The proposed volumes cover first principles; natural organization; experience and value; ethics; institutions and politics; and formal applications. Interoperability with BFO, OMG/MOF, OWL, and model-driven architectures requires explicit mappings and loss records, not superficial resemblance. A future research platform should expose proposition dependencies, countermodels, evidence, competing theories, and publication history.
+\chapter{Open Problems}
+\begin{enumerate}
+\item Can substance, relation, and process theories be compared without prejudging their metaphysical priority?
+\item Which identity conditions survive change, replacement, branching, and fission?
+\item When does a constraint reduce possibilities, and when does it enable new capacities?
+\item How can collective organization be identified without assuming communication or intention?
+\item What constitutes agency and welfare in nonhuman and nonconscious systems?
+\item Can ecological value be measured across heterogeneous outcomes and beneficiaries?
+\item What normative bridges connect natural function to obligation, if any?
+\item When does an organized group count as a political agent, and what grounds its legitimacy?
+\end{enumerate}
+\appendix
+\chapter{Editorial Proposition Index}
+\begin{longtable}{@{}p{0.23\textwidth}p{0.69\textwidth}@{}}
+\toprule
+Topic & Manuscript-level claim\\\midrule
+Identity & Equality is reflexive; identity preserves predicates; restricted indiscernibility does not imply identity.\\
+Modality & Actual implies possible; necessary implies actual; transition restriction preserves reachable-set inclusion.\\
+Organization & Cooperation, coordination, and communication are independent in the minimal signature.\\
+Governance & Organization does not entail collective agency; authority does not entail legitimacy.\\
+Ballots & Opposing strict majorities are impossible; three-way tally conservation requires proof in Lean.\\
+Ethics & Descriptive claims do not entail independent normative claims without bridge premises.\\
+\bottomrule
+\end{longtable}
+This index is editorial, not an assertion that every proposition has been linked to a checked Lean declaration.
+\chapter{Scholarship and Citation Plan}
+Historical interpretations require checked primary and secondary citations before publication. Research strands include Aristotle's metaphysics and teleology, free and modal logic, process ontology, structural realism, philosophy of biology, collective agency, ecological economics, virtue ethics, natural law, and theories of political authority. This draft does not invent bibliographic citations or attribute specific theses to works not yet reviewed.
+\backmatter
+\chapter*{Conclusion}
+Organon seeks to make disagreement intelligible: what each theory assumes, what follows from it, what observations bear on it, and where descriptive explanation ends and normative justification begins.
 \end{document}
