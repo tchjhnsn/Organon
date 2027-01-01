@@ -7,16 +7,14 @@ Organon aims to make competing theories **expressible, comparable, testable, and
 
 This document is a **plan**, not an automatically calculated progress report. A phase is complete only when its exit criteria have been supported by source evidence and reviewed. GitHub PR merges and CI runs are authoritative for code status. We will use Daedalus for state-derived project governance only when its installable interface is stable.
 
-## Current repository baseline (snapshot, 2026-12-31)
+## Current repository baseline (updated 2026-12-31)
 
-- PR #1: foundation docs, concept and proposition registry, initial Lean implementation — merged.
-- PR #2: candidate substance, relation, and process representations — merged; its original main-branch build failed.
-- PR #3: Lean syntax correction and provisional identity across transformation — **open, PR-head CI passing at last check**.
-- PR #4: proposed taxonomy of natural relations, governance, politics, ethics, labor, and teleology — **open** (documentation).
-- PR #5: formal independence of coordination, governance, and politics — **open, stacked on #3**.
-- PR #6: formal independence of coordination, cooperation, and communication — **open, stacked on #5, PR-head CI passing at last check**.
+- PRs #1–#13: merged into `main`, including ontology/identity, coordination, mechanisms, governance, group decisions, executable finite ballots and structured ballot validation.
+- PR #14: ballot invariants and proof corrections **in review**; its CI result must be checked before merge.
+- The core Lean build has passed on previous merged heads; **M00 is not declared complete** until reproducibility, registry validation and proof-hygiene exit gates are explicitly audited.
+- Work is concentrated in M05/M06 while M02–M04 and M07–M12 remain largely unfinished.
 
-**Dependency order:** review/merge #3, verify main, reconcile/merge #4 as research documentation, then #5, then #6; retarget stacked PRs after base changes. Do not infer merge success from CI. Avoid advancing the declared baseline until main builds.
+**Status discipline:** This is a dated snapshot. For live status consult GitHub pull requests and Actions. A merged module is not equivalent to milestone completion.
 
 ## Work streams
 
@@ -241,13 +239,13 @@ Each substantive proposition should eventually record:
 
 ## Immediate execution order
 
-1. Review PR #3 (Lean and identity), merge only after checks and review, verify main.
-2. Review PR #4 (research taxonomy); preserve provisional status.
-3. Retarget and merge PR #5 (collective order) after resolving its base, verify main.
-4. Retarget and merge PR #6 (communication/cooperation/coordination) after resolving its base, verify main.
-5. Add first-class activity, interval, mechanism, outcome and group to the collective-order vocabulary.
-6. Define governance, authority, legitimacy and normative justification as independent hypotheses.
-7. Begin test-driven development of possible/actual/necessary/accessible states and countermodels.
-8. Extend the roadmap with evidence-linked state only after Daedalus integration is viable.
+1. Fix and verify PR #14's Lean proof errors; merge only after successful CI.
+2. Prove tally conservation and decision monotonicity under explicit voting assumptions.
+3. Introduce delegation, representation, revocation and time-indexed membership, separating legal validity from normative legitimacy.
+4. Audit M00/M02: reproducible build, proposition statuses, axiom inventory, registry validation and source provenance.
+5. Implement M03 state-transition reachability, modal operators, capacity and constraints with countermodels.
+6. Connect M03–M04 to natural organization (M05), then expand agency, welfare, ecological economy and ethics (M07–M10).
+7. Prototype interoperability (M11), proposition browsing, publication workflows and LaTeX/PDF builds (M12).
+8. Require evidence-based exit reviews for each milestone; do not equate code coverage with philosophical or empirical completion.
 
 **Completion policy:** The roadmap as a *specification* can be complete while its *implementation* remains incomplete. Never report a phase complete on the basis of this document alone.
