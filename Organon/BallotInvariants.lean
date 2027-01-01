@@ -20,7 +20,7 @@ theorem valid_has_unique_voters
     (e : Election Voter Time) (h : valid e = true) :
     (e.ballots.map Ballot.voter).Nodup := by
   simp only [valid, Bool.and_eq_true] at h
-  exact of_decide_true h.2
+  simpa only [decide_eq_true_eq] using h.2
 
 /-- Acceptance of a strict majority implies structural validity. -/
 theorem accepted_majority_has_unique_voters
